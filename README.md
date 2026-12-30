@@ -1,0 +1,1 @@
+The repo for my multi platform (linux first) music player with a focus mp3 tag editablity and dj preparation.
