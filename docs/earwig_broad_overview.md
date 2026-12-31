@@ -2,6 +2,11 @@
 ##### A linux developed but multi platform music player, with a focus on easy ID3 tagging and editing, as well as file features like moving, copying and deleting. 
 
 ---
+
+NOTE: There is additional information that complements this overview doc from a Claude chat that can be found here: /Users/paulhayes/code/AI/earwig_player/earwig/docs/earwig_handoff.md. This doc works alongside that and using the info here and the handover and from using the $grill-with-docs skill we will start to make a broad epic plan, with each epic being broken down further into detailed sprints. 
+
+---
+
 ### Why EarWig?
 I have recently moved over to Linux as my daily driver and have a windows partition with nothing but my Traktor dj software on and that is ONLY used for djing now. For organising playlists and going through tunes that means I have to boot into the windows side of things and do all my ogrganising on a partition with no internet and ONLY traktor as the means of doing this. Somtimes I want to keep working in Linux and also go through some tunes. Sometimes I want to just quickly blast through a folder of tunes I have just to trash the ones I know I dont need. Sometimes I need to juggle around the file locations of songs and put them in more relevant folders. Sometimes I need to bulk edit MP3's and change all of them to a set genre, or set album. For things like that I could use Mp3 Tag & Rename but I dont want to reinstall that on windows. 
 
