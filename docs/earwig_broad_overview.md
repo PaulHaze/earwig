@@ -1,0 +1,12 @@
+
+- What is EarWig?
+- What problem is it solving?
+- Who is it for?
+- What's wrong with existing solutions?
+- Your ideal workflow — walk me through a typical session, from opening the application to finishing.
+- Must-have features
+- Nice-to-have features
+- What EarWig will deliberately never do
+- Design philosophy — how it should look, feel and behave.
+- Technical preferences and constraints
+- Things you're undecided about
